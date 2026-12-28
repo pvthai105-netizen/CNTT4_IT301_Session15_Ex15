@@ -77,7 +77,7 @@ Sử dụng Bubble Sort:
 |---|---|---|
 | Thời gian (Big-O) | Tốt nhất O(n), xấu nhất O(n²) | Tốt nhất O(n), xấu nhất O(n²) |
 | Bộ nhớ phụ | O(n) do copy list | O(n) do copy list |
-| Đo 10.000 đánh giá | ... giây | ... giây |
+| Đo 10.000 đánh giá | 	1,775 giây | 3,894 giây |
 | Dễ đọc, bảo trì | Dễ hiểu, thao tác chèn | Dễ hiểu, thao tác đổi chỗ |
 | Phù hợp bối cảnh | Tốt khi dữ liệu gần sắp xếp | Có thể dừng sớm nhưng nhiều lần đổi chỗ |
 
